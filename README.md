@@ -77,7 +77,7 @@ The agent successfully learns to navigate between waypoints while avoiding obsta
 
 ## 👥 Authors
 
-- **Project Team** (Add your names here)
+- **Project Team** Yusuf Jarada, Amar Wali, Adeesh Desai
 
 ## 📄 License
 
